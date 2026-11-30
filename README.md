@@ -21,7 +21,3 @@ npm run dev
 ```
 
 Your application will be available at `http://localhost:5173`.
-
-## License
-
-The MIT License (MIT).
